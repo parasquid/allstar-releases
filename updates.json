@@ -3,9 +3,9 @@
     "all-star@parasquid.dev": {
       "updates": [
         {
-          "version": "0.1.10",
-          "update_link": "https://raw.githubusercontent.com/parasquid/allstar-releases/main/all-star-0.1.10.xpi",
-          "update_hash": "sha256:39c7f4d1e829cda3271a33f5ad7d5b8486b447785d2dd447775d6c7a1060aa9e",
+          "version": "0.1.11",
+          "update_link": "https://raw.githubusercontent.com/parasquid/allstar-releases/main/all-star-0.1.11.xpi",
+          "update_hash": "sha256:6efae4db7ce6c5b6aa5927e3933320c44a79ce467461b7afdaa939c23a365410",
           "applications": {
             "gecko": {
               "strict_min_version": "140.0"
